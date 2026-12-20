@@ -17,4 +17,4 @@ Welcome to FoodMart, a modern, responsive, and user-friendly online grocery stor
 
 - HTML5.
 - CSS3
-- JavaScri
+- JavaScr
